@@ -1,0 +1,661 @@
+<body>
+  <div class="container">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anteeza - A Microverse of Madness and Magic</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.header-section {
+    background-color: var(--color-bg-medium);
+    padding-top: 20px;
+    padding-bottom: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header-logo img {
+    width: 84px;
+    height: 32px;
+}
+.header-nav {
+    display: flex;
+    gap: 32px;
+}
+.header-nav a {
+    font-size: 18px;
+    line-height: 1.5;
+}
+@media (max-width: 991px) {
+    .header-nav {
+        display: none; /* Simple hiding for mobile, a hamburger menu would be needed with JS */
+    }
+}
+@media (max-width: 767px) {
+    .header-contact-btn {
+        padding: 6px 16px;
+        font-size: 16px;
+    }
+}
+
+/* CSS for section section:hero */
+.hero-section {
+    background-image: url('images/c7f99e306ccd05612783fce7f9a920da0ac21100.png');
+    background-size: cover;
+    background-position: center;
+    min-height: 900px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.3);
+}
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+.hero-text-content {
+    max-width: 560px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.hero-text-content h1 {
+    font-size: 84px;
+    line-height: 1;
+    letter-spacing: -0.84px;
+}
+@media (max-width: 767px) {
+    .hero-section {
+        min-height: 70vh;
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+    .hero-text-content h1 {
+        font-size: 60px;
+    }
+}
+
+/* CSS for section section:intro */
+.intro-section {
+    background-color: var(--color-bg-light);
+    padding: 112px 0;
+}
+.intro-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 24px;
+    max-width: 800px;
+}
+.intro-container h2 {
+    font-size: 84px;
+    line-height: 1;
+    letter-spacing: -0.84px;
+}
+@media (max-width: 767px) {
+    .intro-section {
+        padding: 80px 0;
+    }
+    .intro-container h2 {
+        font-size: 60px;
+    }
+}
+
+/* CSS for section section:features */
+.features-section {
+    background-color: var(--color-bg-medium);
+    padding: 112px 0;
+}
+.features-container {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+.features-title-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+}
+.features-title-row h3 {
+    font-size: 48px;
+    line-height: 1;
+    letter-spacing: -0.48px;
+    flex-basis: 50%;
+}
+.features-title-row p {
+    flex-basis: 50%;
+}
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+}
+.feature-card {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.feature-card img {
+    border-radius: 16px;
+    width: 100%;
+    aspect-ratio: 296 / 160;
+    object-fit: cover;
+}
+.feature-card h4 {
+    font-size: 32px;
+    line-height: 1.1;
+    letter-spacing: -0.32px;
+}
+.feature-card-text {
+    font-size: 18px;
+    line-height: 1.5;
+}
+@media (max-width: 991px) {
+    .features-title-row {
+        flex-direction: column;
+        gap: 24px;
+    }
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 767px) {
+    .features-section {
+        padding: 80px 0;
+    }
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CSS for section section:why-la */
+.why-la-section {
+    background-color: var(--color-bg-dark);
+    padding: 112px 0;
+}
+.why-la-container {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+.why-la-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.why-la-content h2 {
+    font-size: 48px;
+    line-height: 1;
+    letter-spacing: -0.48px;
+}
+.why-la-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.why-la-list li {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 18px;
+    line-height: 1.5;
+}
+.why-la-list img {
+    width: 16px;
+    height: 16px;
+}
+.why-la-image {
+    flex: 1;
+}
+.why-la-image img {
+    border-radius: 16px;
+    width: 100%;
+}
+@media (max-width: 991px) {
+    .why-la-container {
+        flex-direction: column;
+    }
+}
+@media (max-width: 767px) {
+    .why-la-section {
+        padding: 80px 0;
+    }
+}
+
+/* CSS for section section:status */
+.status-section {
+    background-color: var(--color-bg-light);
+    padding: 112px 0;
+}
+.status-container {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+.status-image {
+    flex: 1;
+}
+.status-image img {
+    border-radius: 16px;
+    width: 100%;
+}
+.status-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.status-content h2 {
+    font-size: 48px;
+    line-height: 1;
+    letter-spacing: -0.48px;
+}
+.status-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.status-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    font-size: 18px;
+    line-height: 1.5;
+}
+.status-list img {
+    width: 24px;
+    height: 24px;
+    margin-top: 3px;
+}
+@media (max-width: 991px) {
+    .status-container {
+        flex-direction: column-reverse;
+    }
+}
+@media (max-width: 767px) {
+    .status-section {
+        padding: 80px 0;
+    }
+}
+
+/* CSS for section section:cta-looking-for */
+.cta-looking-for-section {
+    background-color: var(--color-bg-dark);
+    padding: 112px 0;
+}
+.cta-looking-for-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 32px;
+    max-width: 800px;
+}
+.cta-looking-for-container h2 {
+    font-size: 60px;
+    line-height: 1;
+    letter-spacing: -0.6px;
+}
+.cta-looking-for-container p {
+    font-size: 20px;
+    line-height: 2;
+}
+@media (max-width: 767px) {
+    .cta-looking-for-section {
+        padding: 80px 0;
+    }
+    .cta-looking-for-container h2 {
+        font-size: 48px;
+    }
+}
+
+/* CSS for section section:smarter */
+.smarter-section {
+    background-color: var(--color-bg-medium);
+    padding: 112px 0;
+}
+.smarter-container {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+.smarter-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.smarter-content h2 {
+    font-size: 60px;
+    line-height: 1;
+    letter-spacing: -0.6px;
+}
+.smarter-image {
+    flex: 1;
+}
+.smarter-image img {
+    border-radius: 16px;
+    width: 100%;
+}
+@media (max-width: 991px) {
+    .smarter-container {
+        flex-direction: column;
+    }
+}
+@media (max-width: 767px) {
+    .smarter-section {
+        padding: 80px 0;
+    }
+    .smarter-content h2 {
+        font-size: 48px;
+    }
+}
+
+/* CSS for section section:cta-movement */
+.cta-movement-section {
+    background-color: var(--color-bg-medium);
+    padding: 112px 0;
+}
+.cta-movement-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 80px;
+}
+.cta-movement-heading {
+    flex: 1;
+}
+.cta-movement-heading h2 {
+    font-size: 60px;
+    line-height: 1;
+    letter-spacing: -0.6px;
+}
+.cta-movement-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    align-items: flex-start;
+}
+@media (max-width: 991px) {
+    .cta-movement-container {
+        flex-direction: column;
+        gap: 32px;
+    }
+    .cta-movement-heading h2 {
+        font-size: 48px;
+    }
+}
+@media (max-width: 767px) {
+    .cta-movement-section {
+        padding: 80px 0;
+    }
+}
+
+/* CSS for section section:footer */
+.footer-section {
+    background-color: var(--color-bg-light);
+    padding: 80px 0;
+}
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+}
+.footer-logo img {
+    width: 84px;
+    height: 32px;
+}
+.footer-nav {
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.footer-nav a {
+    font-size: 16px;
+    font-weight: 600;
+}
+.footer-social a img {
+    width: 24px;
+    height: 24px;
+}
+.footer-divider {
+    border: none;
+    height: 2px;
+    background-color: var(--color-text);
+    opacity: 0.2;
+    width: 100%;
+}
+.footer-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+.footer-bottom p, .footer-bottom a {
+    font-size: 16px;
+}
+.footer-legal-links {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+@media (max-width: 991px) {
+    .footer-top {
+        flex-direction: column;
+        gap: 24px;
+    }
+    .footer-nav {
+        order: 2;
+    }
+    .footer-logo {
+        order: 1;
+    }
+    .footer-social {
+        order: 3;
+    }
+}
+@media (max-width: 767px) {
+    .footer-bottom {
+        flex-direction: column;
+        gap: 16px;
+    }
+}
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<header id="header" class="header-section">
+    <div class="header-container section-container">
+        <a href="#hero" class="header-logo">
+            <img src="images/e934b5c59e465605a8683abdc7a0dfb8475ed089.png" alt="Anteeza Company Logo">
+        </a>
+        <nav class="header-nav">
+            <a href="#hero">Home</a>
+            <a href="#features">Explore</a>
+            <a href="#why-la">Why LA</a>
+            <a href="#cta-looking-for">Get Involved</a>
+            <a href="#status">Investor Info</a>
+        </nav>
+        <a href="#footer" class="btn btn-outline header-contact-btn">Contact</a>
+    </div>
+</header>
+<section id="hero" class="hero-section">
+    <div class="section-container hero-content">
+        <div class="hero-text-content">
+            <h1>A Microverse of Madness and Magic</h1>
+            <p>Step inside a mind-bending miniature world where imagination runs wild.<br><br>Perfect for families, creators, and the endlessly curious, this all-indoor experience is made to spark wonder all year long.</p>
+            <a href="#features" class="btn btn-secondary">Learn More</a>
+        </div>
+    </div>
+</section>
+<section id="intro" class="intro-section">
+    <div class="section-container intro-container">
+        <h2>A Microverse Built to Blow Your Mind</h2>
+        <p>Anteeza fuses storytelling, tech, and immersive design into an unforgettable indoor universe.<br><br>This isn’t just a model village, it’s a full-blown world of discovery, built to surprise and delight.</p>
+    </div>
+</section>
+<section id="features" class="features-section">
+    <div class="section-container features-container">
+        <div class="features-title-row">
+            <h3>Explore. Learn. Play. Stay.</h3>
+            <p>Anteeza is more than a miniature world, it’s a storytelling ecosystem.<br><br>Here’s what we’re building:</p>
+        </div>
+        <div class="features-grid">
+            <article class="feature-card">
+                <img src="images/870c68072ef31f1640257f07d6083b4aa4b6ac65.png" alt="Hyper-Detailed Miniature Cities">
+                <h4>Hyper-Detailed Miniature Cities</h4>
+                <p class="feature-card-text">Stunningly intricate landscapes, global landmarks, and cityscapes alive with motion and light.</p>
+            </article>
+            <article class="feature-card">
+                <img src="images/6efdc959c55fa46bd0f030e6771cc508f05f93de.png" alt="Interactive Edutainment Zones">
+                <h4>Interactive Edutainment Zones</h4>
+                <p class="feature-card-text">Hands-on environments that teach through play, perfect for kids, creators, and curious minds.</p>
+            </article>
+            <article class="feature-card">
+                <img src="images/f5489a75939ce308496a00bbf4fec451ccdc3c9e.png" alt="Immersive Dining & Retail Spaces">
+                <h4>Immersive Dining & Retail Spaces</h4>
+                <p class="feature-card-text">Indulge in themed cafés, unique shops, and all-day experiences designed for discovery.</p>
+            </article>
+            <article class="feature-card">
+                <img src="images/9cf3b4fe64691e3b4639cb977a3a269b92476fa6.png" alt="Evolving Attractions">
+                <h4>Evolving Attractions</h4>
+                <p class="feature-card-text">Seasonal updates, new storylines, and modular zones that grow over time.</p>
+            </article>
+        </div>
+    </div>
+</section>
+<section id="why-la" class="why-la-section">
+    <div class="section-container why-la-container">
+        <div class="why-la-content">
+            <h2>Why LA? Because It’s Time.</h2>
+            <p>With 50+ million annual visitors and zero truly immersive indoor theme parks, Los Angeles is overdue for something bold.<br><br>Anteeza fills the gap, a cultural anchor that blends creativity, curiosity, and all-season access for families, schools, tourists, and creators</p>
+            <ul class="why-la-list">
+                <li><img src="images/9207_62865.svg" alt="anchor icon"><span>A cultural anchor for year-round indoor exploration.</span></li>
+                <li><img src="images/9207_62869.svg" alt="explore icon"><span>Designed for families, creators, and curious explorers.</span></li>
+                <li><img src="images/9207_62873.svg" alt="indoor icon"><span>Easy integration with tourism zones</span></li>
+            </ul>
+        </div>
+        <div class="why-la-image">
+            <img src="images/4cae3ec27c9e9fd9f18494e162e50991ed6cbe39.png" alt="A miniature model of the Griffith Observatory at sunset.">
+        </div>
+    </div>
+</section>
+<section id="status" class="status-section">
+    <div class="section-container status-container">
+        <div class="status-image">
+            <img src="images/46bb8f45b8c9b39ae6991b43fbcd1990f055a07e.png" alt="A workshop with people building miniature models on large tables.">
+        </div>
+        <div class="status-content">
+            <h2>Where We Are Now</h2>
+            <p>Anteeza is deep in development, actively designing, modeling, and shaping every corner of the experience.</p>
+            <ul class="status-list">
+                <li><img src="images/9207_62902.svg" alt="checklist icon"><span>1. Finalize concept art and attraction zones</span></li>
+                <li><img src="images/9207_62906.svg" alt="checklist icon"><span>2. Complete market feasibility and site analysis</span></li>
+                <li><img src="images/9207_62910.svg" alt="checklist icon"><span>3. Design immersive storytelling, interactive touchpoints, and guest flow</span></li>
+            </ul>
+        </div>
+    </div>
+</section>
+<section id="cta-looking-for" class="cta-looking-for-section">
+    <div class="section-container cta-looking-for-container">
+        <h2>We’re actively looking for:</h2>
+        <p>Strategic investors<br>Creative collaborators<br>Development and site partners<br>Location-based entertainment experts</p>
+        <a href="#footer" class="btn btn-primary">Contact Us</a>
+    </div>
+</section>
+<section id="smarter" class="smarter-section">
+    <div class="section-container smarter-container">
+        <div class="smarter-content">
+            <h2>Smarter. Smaller. More Magical.</h2>
+            <p>Anteeza is redefining what it means to “go to a theme park.” No long lines. No sprawl. Just bold storytelling, interactive design, and affordable fun, all under one roof.<br><br>This is indoor entertainment reimagined for today’s curious minds and experience-driven families.</p>
+        </div>
+        <div class="smarter-image">
+            <img src="images/a2b05baa556f9d9d74de27da98699ab945c1079d.png" alt="A couple looking at a miniature model of a lush, green landscape with treehouses.">
+        </div>
+    </div>
+</section>
+<section id="cta-movement" class="cta-movement-section">
+    <div class="section-container cta-movement-container">
+        <div class="cta-movement-heading">
+            <h2>This Isn’t a Theme Park. This Is a Movement in Miniature.</h2>
+        </div>
+        <div class="cta-movement-content">
+            <p>If you're an investor, partner, or creative stakeholder, now is the time to get involved. Anteeza is set to redefine indoor attractions in LA, and you can be part of this groundbreaking journey.</p>
+            <a href="#footer" class="btn btn-primary">Contact Us</a>
+        </div>
+    </div>
+</section>
+<footer id="footer" class="footer-section">
+    <div class="section-container footer-container">
+        <div class="footer-top">
+            <a href="#hero" class="footer-logo">
+                <img src="images/e934b5c59e465605a8683abdc7a0dfb8475ed089.png" alt="Anteeza Company Logo">
+            </a>
+            <nav class="footer-nav">
+                <a href="#hero">Home</a>
+                <a href="#features">Explore</a>
+                <a href="#why-la">Why LA</a>
+                <a href="#cta-looking-for">Get Involved</a>
+                <a href="#status">Investor Info</a>
+                <a href="#footer">Contact Us</a>
+            </nav>
+            <div class="footer-social">
+                <a href="https://www.linkedin.com/company/anteeza" target="_blank" rel="noopener noreferrer">
+                    <img src="images/9207_62760.svg" alt="LinkedIn icon">
+                </a>
+            </div>
+        </div>
+        <hr class="footer-divider">
+        <div class="footer-bottom">
+            <p>© 2025 Anteeza. All rights reserved.</p>
+            <div class="footer-legal-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Cookie Settings</a>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
+  </div>
+</body>
